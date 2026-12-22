@@ -1,5 +1,7 @@
 # ghlearning-grpchealthchecks
 
+[![.NET](https://github.com/gordon-hung/ghlearning-grpchealthchecks/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-grpchealthchecks/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-grpchealthchecks/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-grpchealthchecks)
+
 **English** | [繁體中文](README.zh-TW.md)
 
 A gRPC service that exposes the standard **gRPC health checking protocol**, and a Web API client that calls it.
@@ -31,9 +33,12 @@ Prerequisite: [.NET 11 SDK](https://dotnet.microsoft.com/download). Start the gR
 
 ```bash
 dotnet build
+dotnet test
 dotnet run --project src/GHLearning.GrpcHealthChecks.GrpcService
 dotnet run --project src/GHLearning.GrpcHealthChecks.WebApi
 ```
+
+The tests need no running server: the gRPC service is hosted in memory and the Web API uses substituted clients.
 
 ## Additional resources
 

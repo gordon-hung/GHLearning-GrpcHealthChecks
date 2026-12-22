@@ -1,5 +1,7 @@
 # ghlearning-grpchealthchecks
 
+[![.NET](https://github.com/gordon-hung/ghlearning-grpchealthchecks/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-grpchealthchecks/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-grpchealthchecks/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-grpchealthchecks)
+
 [English](README.md) | **繁體中文**
 
 提供標準 **gRPC 健康檢查協定** 的 gRPC 服務，以及呼叫它的 Web API 用戶端。
@@ -31,9 +33,12 @@
 
 ```bash
 dotnet build
+dotnet test
 dotnet run --project src/GHLearning.GrpcHealthChecks.GrpcService
 dotnet run --project src/GHLearning.GrpcHealthChecks.WebApi
 ```
+
+執行測試不需要啟動伺服器：gRPC 服務在記憶體內執行，Web API 則使用替身用戶端。
 
 ## 其他資源
 
