@@ -42,5 +42,6 @@ CI runs on GitHub Actions: `.github/workflows/codecov.yml`, `.github/workflows/d
 - Follow the existing code style and `.editorconfig` (when present). Match the surrounding code before introducing new patterns.
 - Async methods end with `Async`; interfaces start with `I`; prefer constructor injection.
 - Tests use xUnit + NSubstitute. Do not introduce other test or mocking frameworks (NUnit, MSTest, Moq, FakeItEasy). Add or update tests together with behaviour changes.
+- Keep the direct `IdentityModel` 5.2.0 reference: `AspNetCore.HealthChecks.UI` 9.0.0 needs it at run time, and without it `/healthz-ui` stays empty.
 - Values in `appsettings*.json` are local development samples. Never commit real secrets, tokens or connection strings.
 - Commit messages follow Conventional Commits (`feat:`, `fix:`, `refactor:`, `docs:`, `chore:`, `ci:`).

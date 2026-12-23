@@ -4,6 +4,8 @@
 		<PackageReference Include="AspNetCore.HealthChecks.UI" Version="9.0.0" />
 		<!-- AspNetCore.HealthChecks.UI 9.0.0 間接引用 KubernetesClient 15.0.1（GHSA-w7r3-mgwf-4mqq），直接指定已修正版本 -->
 		<PackageReference Include="KubernetesClient" Version="21.0.41" />
+		<!-- AspNetCore.HealthChecks.UI 9.0.0 執行時需要 IdentityModel 5.2，但新版 KubernetesClient 不再帶入；缺少時 /healthz-ui 不會有資料 -->
+		<PackageReference Include="IdentityModel" Version="5.2.0" />
 		<!-- KubernetesClient 21.0.41 間接引用 YamlDotNet 18.1.0（GHSA-r5w3-c3gf-w53h），直接指定已修正版本 -->
 		<PackageReference Include="YamlDotNet" Version="18.1.2" />
 		<PackageReference Include="AspNetCore.HealthChecks.UI.InMemory.Storage" Version="9.0.0" />

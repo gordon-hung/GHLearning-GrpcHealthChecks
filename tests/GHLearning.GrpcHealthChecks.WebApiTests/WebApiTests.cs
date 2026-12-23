@@ -1,5 +1,6 @@
 using System.Net;
 using System.Text.Json;
+using System.Reflection;
 using Grpc.Core;
 using Microsoft.AspNetCore.Http;
 using Microsoft.Extensions.DependencyInjection;
@@ -58,6 +59,17 @@ public sealed class WebApiTests : IDisposable
 
 		Assert.Equal("Healthy", json.RootElement.GetProperty("Status").GetString());
 		Assert.Equal("Healthy", json.RootElement.GetProperty("Entries").GetProperty("self").GetProperty("Status").GetString());
+	}
+
+	/// <summary>
+	/// The dashboard loads these only when it polls, so a missing one leaves it empty without failing the page.
+	/// </summary>
+	[Fact]
+	public void Health_Ui_Dependencies_Are_Deployed()
+	{
+		var references = typeof(global::HealthChecks.UI.Configuration.Settings).Assembly.GetReferencedAssemblies();
+
+		Assert.All(references, x => Assert.NotNull(Assembly.Load(x)));
 	}
 
 	[Theory]
