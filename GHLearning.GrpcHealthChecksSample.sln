@@ -5,15 +5,15 @@ VisualStudioVersion = 17.13.35818.85
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.GrpcHealthChecks.GrpcService", "src\GHLearning.GrpcHealthChecks.GrpcService\GHLearning.GrpcHealthChecks.GrpcService.csproj", "{73FC9481-0D16-CDA9-7D79-E47590BBF163}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.GrpcHealthChecksSample.GrpcService", "src\GHLearning.GrpcHealthChecksSample.GrpcService\GHLearning.GrpcHealthChecksSample.GrpcService.csproj", "{73FC9481-0D16-CDA9-7D79-E47590BBF163}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.GrpcHealthChecks.WebApi", "src\GHLearning.GrpcHealthChecks.WebApi\GHLearning.GrpcHealthChecks.WebApi.csproj", "{D245F5D2-E554-4D6E-817C-E2CB15B63C8E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.GrpcHealthChecksSample.WebApi", "src\GHLearning.GrpcHealthChecksSample.WebApi\GHLearning.GrpcHealthChecksSample.WebApi.csproj", "{D245F5D2-E554-4D6E-817C-E2CB15B63C8E}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.GrpcHealthChecks.GrpcServiceTests", "tests\GHLearning.GrpcHealthChecks.GrpcServiceTests\GHLearning.GrpcHealthChecks.GrpcServiceTests.csproj", "{CF620019-978D-4A54-9042-A6AE8582310B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.GrpcHealthChecksSample.GrpcServiceTests", "tests\GHLearning.GrpcHealthChecksSample.GrpcServiceTests\GHLearning.GrpcHealthChecksSample.GrpcServiceTests.csproj", "{CF620019-978D-4A54-9042-A6AE8582310B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.GrpcHealthChecks.WebApiTests", "tests\GHLearning.GrpcHealthChecks.WebApiTests\GHLearning.GrpcHealthChecks.WebApiTests.csproj", "{A277EC74-C36C-4A8A-A684-5970E38417F0}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.GrpcHealthChecksSample.WebApiTests", "tests\GHLearning.GrpcHealthChecksSample.WebApiTests\GHLearning.GrpcHealthChecksSample.WebApiTests.csproj", "{A277EC74-C36C-4A8A-A684-5970E38417F0}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

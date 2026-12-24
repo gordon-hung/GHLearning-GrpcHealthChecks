@@ -38,7 +38,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<Protobuf Include="..\GHLearning.GrpcHealthChecks.GrpcService\Protos\greet.proto" Link="Protos\greet.proto" GrpcServices="Client" />
+		<Protobuf Include="..\GHLearning.GrpcHealthChecksSample.GrpcService\Protos\greet.proto" Link="Protos\greet.proto" GrpcServices="Client" />
 	</ItemGroup>
 
 </Project>

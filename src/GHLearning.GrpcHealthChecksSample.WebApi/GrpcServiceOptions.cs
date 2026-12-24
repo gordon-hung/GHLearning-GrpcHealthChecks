@@ -1,4 +1,4 @@
-﻿namespace GHLearning.GrpcHealthChecks.WebApi;
+﻿namespace GHLearning.GrpcHealthChecksSample.WebApi;
 
 public record GrpcServiceOptions
 {

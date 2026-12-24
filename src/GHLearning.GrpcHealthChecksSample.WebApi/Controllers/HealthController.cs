@@ -2,7 +2,7 @@
 using Microsoft.AspNetCore.Mvc;
 using static Grpc.Health.V1.HealthCheckResponse.Types;
 
-namespace GHLearning.GrpcHealthChecks.WebApi.Controllers;
+namespace GHLearning.GrpcHealthChecksSample.WebApi.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]

@@ -4,7 +4,7 @@ using Grpc.Core;
 
 using Grpc.Core.Interceptors;
 
-namespace GHLearning.GrpcHealthChecks.WebApi.Interceptors;
+namespace GHLearning.GrpcHealthChecksSample.WebApi.Interceptors;
 
 internal class TracingHandlerInterceptor(ActivitySource activitySource) : Interceptor
 {

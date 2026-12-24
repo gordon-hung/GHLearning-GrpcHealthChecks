@@ -1,6 +1,6 @@
-# ghlearning-grpchealthchecks
+# ghlearning-grpc-healthchecks-sample
 
-[![.NET](https://github.com/gordon-hung/ghlearning-grpchealthchecks/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-grpchealthchecks/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-grpchealthchecks/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-grpchealthchecks)
+[![.NET](https://github.com/gordon-hung/ghlearning-grpc-healthchecks-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-grpc-healthchecks-sample/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-grpc-healthchecks-sample/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-grpc-healthchecks-sample)
 
 [English](README.md) | **繁體中文**
 
@@ -16,8 +16,8 @@
 
 | 專案 | 角色 |
 |---|---|
-| `GHLearning.GrpcHealthChecks.GrpcService` | 提供 `greet.Greeter` 服務的 gRPC 伺服器（`Protos/greet.proto`）。`AddGrpcHealthChecks` 將 `greet.Greeter` 的健康狀態對應到標記為 `greeter` 的檢查，`MapGrpcHealthChecksService` 公開 `grpc.health.v1.Health`。 |
-| `GHLearning.GrpcHealthChecks.WebApi` | 透過具型別用戶端呼叫 gRPC 服務的 Web API，含記錄、追蹤與錯誤處理 interceptor。 |
+| `GHLearning.GrpcHealthChecksSample.GrpcService` | 提供 `greet.Greeter` 服務的 gRPC 伺服器（`Protos/greet.proto`）。`AddGrpcHealthChecks` 將 `greet.Greeter` 的健康狀態對應到標記為 `greeter` 的檢查，`MapGrpcHealthChecksService` 公開 `grpc.health.v1.Health`。 |
+| `GHLearning.GrpcHealthChecksSample.WebApi` | 透過具型別用戶端呼叫 gRPC 服務的 Web API，含記錄、追蹤與錯誤處理 interceptor。 |
 
 ### Web API 端點
 
@@ -34,8 +34,8 @@
 ```bash
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.GrpcHealthChecks.GrpcService
-dotnet run --project src/GHLearning.GrpcHealthChecks.WebApi
+dotnet run --project src/GHLearning.GrpcHealthChecksSample.GrpcService
+dotnet run --project src/GHLearning.GrpcHealthChecksSample.WebApi
 ```
 
 執行測試不需要啟動伺服器：gRPC 服務在記憶體內執行，Web API 則使用替身用戶端。

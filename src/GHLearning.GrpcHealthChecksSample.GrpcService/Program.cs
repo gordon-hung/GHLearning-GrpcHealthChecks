@@ -1,4 +1,4 @@
-﻿using GHLearning.GrpcHealthChecks.GrpcService.Services;
+﻿using GHLearning.GrpcHealthChecksSample.GrpcService.Services;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
 using OpenTelemetry;
 using OpenTelemetry.Exporter;

@@ -1,6 +1,6 @@
-﻿using GHLearning.GrpcHealthChecks.GrpcService;
-using GHLearning.GrpcHealthChecks.WebApi;
-using GHLearning.GrpcHealthChecks.WebApi.Interceptors;
+﻿using GHLearning.GrpcHealthChecksSample.GrpcService;
+using GHLearning.GrpcHealthChecksSample.WebApi;
+using GHLearning.GrpcHealthChecksSample.WebApi.Interceptors;
 using Grpc.Core;
 using Grpc.Health.V1;
 using Grpc.Net.Client.Balancer;

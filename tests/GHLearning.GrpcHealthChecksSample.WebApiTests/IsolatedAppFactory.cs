@@ -2,8 +2,8 @@ using System.Buffers.Binary;
 using System.Collections.Concurrent;
 using System.Net;
 using System.Net.Http.Headers;
-using GHLearning.GrpcHealthChecks.GrpcService;
-using GHLearning.GrpcHealthChecks.WebApi.Controllers;
+using GHLearning.GrpcHealthChecksSample.GrpcService;
+using GHLearning.GrpcHealthChecksSample.WebApi.Controllers;
 using Google.Protobuf;
 using Grpc.Core;
 using Grpc.Health.V1;
@@ -13,7 +13,7 @@ using Microsoft.AspNetCore.TestHost;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 
-namespace GHLearning.GrpcHealthChecks.WebApiTests;
+namespace GHLearning.GrpcHealthChecksSample.WebApiTests;
 
 /// <summary>
 /// Hosts the real startup pipeline in memory. gRPC calls are answered by <see cref="GrpcServer"/>; the services that

@@ -7,7 +7,7 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Options;
 using OpenTelemetry.Instrumentation.AspNetCore;
 
-namespace GHLearning.GrpcHealthChecks.WebApiTests;
+namespace GHLearning.GrpcHealthChecksSample.WebApiTests;
 
 public sealed class WebApiTests : IDisposable
 {
